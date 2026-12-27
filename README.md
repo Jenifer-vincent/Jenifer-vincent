@@ -16,8 +16,10 @@
   <a href="https://www.linkedin.com/in/jenifer-vincent/">LinkedIn</a>
   &nbsp;•&nbsp;
   <a href="mailto:vincentjenifer16629@gmail.com">Email</a>
+  &nbsp;•&nbsp;
+  <a href="https://jenifer-vincent.vercel.app/">Portfolio</a>
+  <p align="center">
 </p>
-
 ---
 
 ## 🧠 About Me

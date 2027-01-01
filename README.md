@@ -7,7 +7,6 @@
 <p align="center">
   <strong>AI/ML • Full-Stack Development • Applied AI</strong>
 </p>
-
 <p align="center">
   Building practical software where <strong>AI meets real-world problems.</strong> ✦
 </p>
